@@ -59,7 +59,9 @@ RL-IL-DOM-SLR/
 ├── README.md
 ├── RL-IL-DOM-SLR.xlsx
 ├── figures/
-│   └── PRISMA.png
+│   ├── PRISMA.pdf
+│   ├── PRISMA.png
+│   └── keyword_cooccurence_full_VOSviewer.pdf
 └── Databases/
     ├── IEEEXplore/
     │   ├── IEEEXplore.csv
